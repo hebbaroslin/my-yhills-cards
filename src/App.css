@@ -1,0 +1,82 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff7ed;
+  color: #3f2d20;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 60px 30px;
+  text-align: center;
+}
+
+.app h1 {
+  font-size: 42px;
+  margin-bottom: 45px;
+  color: #9a3412;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 220px;
+  min-height: 240px;
+  padding: 30px 20px;
+  background: #ffffff;
+  border: 2px solid #fed7aa;
+  border-radius: 16px;
+  box-shadow: 0 6px 15px rgba(154, 52, 18, 0.12);
+}
+
+.card h2 {
+  margin: 10px 0 30px;
+  font-size: 27px;
+  color: #c2410c;
+}
+
+.card p {
+  font-size: 17px;
+  font-weight: bold;
+  margin-bottom: 28px;
+}
+
+.liked {
+  color: #15803d;
+}
+
+.not-liked {
+  color: #78716c;
+}
+
+.card button {
+  border: none;
+  padding: 11px 28px;
+  border-radius: 8px;
+  background: #ea580c;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background: #c2410c;
+}
+.card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
